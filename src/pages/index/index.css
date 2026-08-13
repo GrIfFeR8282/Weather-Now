@@ -1,0 +1,22 @@
+.div-index-fullcontext,
+body {
+    background-color: var(--neutral900);
+}
+
+.div-index-fullcontext {
+    padding: 3rem 3rem;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.header-index {
+    justify-content: space-between;
+}
+
+.h1-index-pagetitle {
+    color: var(--neutral0);
+    margin-top: 3rem;
+    font-size: 4rem;
+    font-weight: 800;
+}

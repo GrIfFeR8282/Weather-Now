@@ -1,0 +1,50 @@
+.div-settingstab-fullcontext {
+    position: relative;
+}
+
+.button-unitsettings {
+    background-color: var(--neutral700);
+    color: var(--neutral0);
+    border-radius: 0.3rem;
+    font-size: 1.2rem;
+    padding: 0;
+    width: 8rem;
+    justify-content: center;
+    height: 3rem;
+    align-items: center;
+}
+
+.div-unitsettings-background {
+    gap: 0.75rem;
+    padding: 0;
+}
+
+.div-unitsettings-context {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 125%;
+    background-color: var(--neutral700);
+    border: 0.1em solid var(--neutral600);
+    padding: 0.4em;
+    border-radius: 0.5rem;
+}
+
+.button-unitsettings-switchmetric {
+    justify-content: start;
+}
+
+.button-optionsblock-optionbutton-style,
+.button-unitsettings-switchmetric {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 0.65rem 0.7rem;
+    font-size: 1.1rem;
+    border-radius: 0.35rem;
+}
+
+.button-optionsblock-optionbutton-style:hover,
+.button-unitsettings-switchmetric:hover {
+    background-color: var(--neutral600);
+}
