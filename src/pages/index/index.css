@@ -12,6 +12,7 @@ body {
 
 .header-index {
     justify-content: space-between;
+    width: 100%;
 }
 
 .h1-index-pagetitle {

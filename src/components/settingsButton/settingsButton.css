@@ -19,19 +19,46 @@
     padding: 0;
 }
 
+.div-unitsettings-settingsection {
+    text-align: start;
+}
+
 .div-unitsettings-context {
     position: absolute;
-    left: 50%;
+    left: 20%;
     transform: translateX(-50%);
     top: 125%;
     background-color: var(--neutral700);
     border: 0.1em solid var(--neutral600);
-    padding: 0.4em;
+    padding: 0;
     border-radius: 0.5rem;
+    overflow: hidden;
+    min-width: 12rem;
+    transition: max-height 0.5s ease, opacity 0.7s ease, padding 0.3s ease;
+    max-height: 0rem;
+    opacity: 0;
+}
+
+.div-unitsettings-context-opened {
+    max-height: 30rem;
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    padding: 0.4em;
+}
+
+.div-unitsettings-settingsection {
+    gap: 0.25rem;
 }
 
 .button-unitsettings-switchmetric {
     justify-content: start;
+}
+
+.hr-unitsettings-style {
+    width: 95%;
+    height: 0.1mm;
+    color: var(--neutral600);
 }
 
 .button-optionsblock-optionbutton-style,
@@ -40,11 +67,41 @@
     color: white;
     border: none;
     padding: 0.65rem 0.7rem;
-    font-size: 1.1rem;
+    font-size: 1rem;
     border-radius: 0.35rem;
 }
 
 .button-optionsblock-optionbutton-style:hover,
-.button-unitsettings-switchmetric:hover {
+.button-unitsettings-switchmetric:hover,
+.button-optionbutton-selected-style {
     background-color: var(--neutral600);
+}
+
+.h1-settingsection-title {
+    color: var(--neutral300);
+    font-size: 0.9rem;
+    padding: 0;
+    margin: 0.5rem 0.3rem;
+}
+
+.div-optionbutton-background-style {
+    align-items: center;
+}
+
+.div-optionbutton-selected-style {
+    justify-content: space-between;
+    width: 100%;
+}
+
+.div-optionbutton-notselected-style {
+    justify-content: start;
+}
+
+.p-optionbutton-style {
+    flex-wrap: nowrap;
+}
+
+.img-optionbutton-checked-style {
+    width: auto;
+    height: 1rem;
 }
