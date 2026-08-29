@@ -87,7 +87,7 @@ export const SettingsButton = ({
         <div className="div-settingstab-fullcontext">
             <button onClick={() => handleOpenTab()} className="button-unitsettings button-default-style" type="button">
                 <div className="div-unitsettings-background flex-row-style">
-                    <img src={settingsIcon} alt="" />
+                    <img className={`img-unitsettings-settingsicon ${settingstab ? "rotate90-style" : ""}`} src={settingsIcon} alt="" />
                     <p className="p-unitsettings-title">Units</p>
                     <img src={arrowIcon} alt="" />
                 </div>

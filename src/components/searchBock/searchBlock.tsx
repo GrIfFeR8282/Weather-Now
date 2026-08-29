@@ -1,4 +1,4 @@
-import "./searchblock.css"
+import "./searchBlock.css"
 
 import searchIcon from "../../assets/img/icon-search.svg"
 
