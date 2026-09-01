@@ -32,9 +32,15 @@ body {
 
 .button-default-style {
     border: none;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.5s ease;
     cursor: pointer;
     display: flex;
+}
+
+.justify-center-style {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
 .no-margin-style {

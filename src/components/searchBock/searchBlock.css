@@ -1,0 +1,52 @@
+.form-searchplace-context {
+    gap: 1rem;
+    width: 100%;
+    justify-content: center;
+}
+
+.div-searchplace-input-context {
+    background-color: var(--neutral700);
+    padding: 0.75rem 1rem;
+    border-radius: 0.55rem;
+    gap: 1rem;
+    width: 30%;
+}
+
+.input-searchplace {
+    background-color: transparent;
+    border: none;
+    color: var(--neutral0);
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+}
+
+.div-searchplace-input-context,
+.input-searchplace {
+    cursor: pointer;
+    align-items: center;
+}
+
+.input-searchplace:placeholder-shown {
+    color: var(--neutral0);
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.button-searchplace-submit {
+    width: 6rem;
+    border-radius: 0.5rem;
+    font-size: 0.85rem;
+    color: white;
+    font-weight: 600;
+    background-color: var(--blue500);
+}
+
+.button-searchplace-submit:hover {
+    background-color: var(--blue700);
+}
+
+.img-searchicon {
+    width: auto;
+    height: 85%;
+}
